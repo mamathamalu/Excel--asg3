@@ -34,14 +34,14 @@ The analysis utilizes three data tables by a unique column "Customer ID";
 - *Data Standardization*: Clean non-numeric characters in "NumberOfMajorSurgeries" column in the “Medical Examinations” Table to a numerical data type. Clear the inconsistencies in 'Heart Issues' and 'Smoker' Status using 'Find & Replace'.
 - *Categorization*:
        - *Create a new column 'Weight Status' : Categorize 'BMI' values into;
-                               - *Below 18.5 : Underweight
-                               - *18.5 -24.9 : Normal Weight
-                               - *25.0 - 29.9 : Overweight
-                               - *30.0 and Above : Obesity
+                               - *Below 18.5* : Underweight
+                               - *18.5 -24.9* : Normal Weight
+                               - *25.0 - 29.9* : Overweight
+                               - *30.0 and Above* : Obesity
        - *Create another column 'Diabetes status' : Categorize 'HBA1C' levels into;
-                               - *Below 5.7 : Normal
-                               - * 5.7 - 6.4 : Prediabetes
-                               - * 6.5 and above : Diabetes
+                               - *Below 5.7* : Normal
+                               - * 5.7 - 6.4* : Prediabetes
+                               - * 6.5 and above* : Diabetes
   - *Merge Columns *: Merge 'year','month' and 'date' columns into one column 'Date of Birth' in 'DD-MMM-YYYY' format using 'DATEVALUE()' Function.
   -  *Calculate customer 'Age' based on data collection reference date ('8th june 2023') using 'DATEDIF()' function.
   -  *Formatting*: Format the 'Charges' column as currency.
