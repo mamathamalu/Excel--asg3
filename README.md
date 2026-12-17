@@ -70,7 +70,7 @@ all visualizations, supporting comparison of health outcomes and charges based o
 
   ## Tools used:
 
-    - *Microsoft Excel*: Data Cleaning, Data Transformation, Pivot Tables,Pivot Charts, Text to Columns, Flash Fill ,Functions(VLOOKUP(),DATEVALUE(),DATEDIF()), and Dashboard Design.
+    - *Microsoft Excel*: Data Cleaning, Data Transformation, Pivot Tables,Pivot Charts, Text to Columns, Flash Fill ,Functions( VLOOKUP(), DATEVALUE(), DATEDIF() ), and Dashboard Design.
 
 
   
